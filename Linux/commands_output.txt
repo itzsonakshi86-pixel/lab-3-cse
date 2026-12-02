@@ -1,0 +1,97 @@
+total 208
+drwxr-x---+ 45 sonakshigupta  staff   1440  2 Dec 22:17 .
+drwxr-xr-x   5 root           admin    160  8 Jun 14:42 ..
+-r--------   1 sonakshigupta  staff      7  8 Jun 14:42 .CFUserTextEncoding
+drwx------@  5 sonakshigupta  staff    160  8 Sep 00:34 .copilot
+-rw-r--r--@  1 sonakshigupta  staff  14340  2 Dec 22:41 .DS_Store
+drwx------+ 10 sonakshigupta  staff    320 25 Nov 01:24 .Trash
+drwxr-xr-x@  5 sonakshigupta  staff    160  2 Sep 11:07 .vscode
+drwxr-xr-x@  3 sonakshigupta  staff     96  2 Sep 11:07 .vscode-shared
+-rw-r--r--   1 sonakshigupta  staff    166  8 Sep 00:28 .zprofile
+-rw-------   1 sonakshigupta  staff     65 22 Nov 01:59 .zsh_history
+drwx------   8 sonakshigupta  staff    256  2 Dec 22:17 .zsh_sessions
+-rw-r--r--@  1 sonakshigupta  staff    658  7 Oct 11:23 2position.html
+-rw-r--r--@  1 sonakshigupta  staff      2  6 Oct 15:35 5oct.html
+-rw-r--r--@  1 sonakshigupta  staff    223 26 Oct 09:59 aftersem.html
+-rw-r--r--@  1 sonakshigupta  staff    562 24 Oct 10:41 aftersem.py
+-rw-r--r--@  1 sonakshigupta  staff  11159 29 Oct 13:07 alex.html
+drwx------@ 17 sonakshigupta  staff    544  2 Dec 22:50 Applications
+-rw-r--r--@  1 sonakshigupta  staff     69 16 Nov 11:13 class n obj.py
+-rw-r--r--@  1 sonakshigupta  staff      0 28 Sep 10:33 class.css
+drwx------@ 31 sonakshigupta  staff    992  2 Dec 22:43 Desktop
+-rw-r--r--@  1 sonakshigupta  staff    212 16 Nov 09:25 dictionaries.py
+drwx------@  3 sonakshigupta  staff     96  8 Jun 14:54 Documents
+drwx------@ 56 sonakshigupta  staff   1792  2 Dec 22:36 Downloads
+-rw-r--r--@  1 sonakshigupta  staff    207  2 Nov 10:32 flex.html
+-rw-r--r--@  1 sonakshigupta  staff      0  2 Nov 10:28 flexbox.html
+-rw-r--r--@  1 sonakshigupta  staff      0 28 Sep 09:38 html.css
+-rw-r--r--@  1 sonakshigupta  staff      0 16 Nov 09:35 index.html
+-rw-r--r--@  1 sonakshigupta  staff      0  1 Dec 20:40 lab3.html
+drwx------@ 84 sonakshigupta  staff   2688 13 Jun 18:54 Library
+-rw-r--r--@  1 sonakshigupta  staff     51 30 Sep 10:23 maths.py
+-rw-r--r--@  1 sonakshigupta  staff     12 30 Sep 10:14 mon.py
+drwx------   4 sonakshigupta  staff    128  8 Jun 14:55 Movies
+drwx------+  4 sonakshigupta  staff    128  8 Jun 15:56 Music
+-rw-r--r--@  1 sonakshigupta  staff      8  8 Oct 14:42 oct.py
+drwx------+  5 sonakshigupta  staff    160 20 Jul 23:58 Pictures
+-rw-r--r--@  1 sonakshigupta  staff    658  7 Oct 11:22 position2.html
+-rw-r--r--@  1 sonakshigupta  staff     16 30 Sep 11:22 project.html
+-rw-r--r--@  1 sonakshigupta  staff   3986  5 Oct 00:03 project2.html
+drwxr-xr-x+  4 sonakshigupta  staff    128  8 Jun 14:42 Public
+-rw-r--r--@  1 sonakshigupta  staff    340 10 Sep 15:05 python 10 sept
+drwxr-xr-x   5 sonakshigupta  staff    160  3 Oct 16:51 python basics
+-rw-r--r--@  1 sonakshigupta  staff     15  1 Oct 14:50 shift1.py
+-rw-r--r--@  1 sonakshigupta  staff    214 16 Nov 10:15 style.css
+-rw-r--r--@  1 sonakshigupta  staff      0 22 Sep 00:07 web dev
+drwxr-xr-x   7 sonakshigupta  staff    224 21 Sep 09:32 web dev 2
+
+===== PROCESS INFORMATION =====
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+sonakshigupta     1814 202.3  3.4 447974944 284688   ??  R    11:43PM   0:02.05 /Applications/Keynote Creator Studio.app/Contents/MacOS/Keynote
+sonakshigupta      765  20.5  0.2 441981568  13856   ??  S     9:49PM   0:56.38 /usr/libexec/spotlightknowledged.updater -u
+sonakshigupta     1474  15.7  0.5 446955824  38992   ??  Ss   10:54PM   1:06.86 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xpc/Contents/MacOS/com.apple.WebKit.Networking
+_windowserver      403  14.7  0.8 468814672  68432   ??  Ss    9:48PM  17:05.63 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+_spotlight         995  12.4  0.2 441993072  14752   ??  S     9:49PM   0:00.24 /usr/libexec/trustd --agent
+sonakshigupta      659  10.2  0.1 441918480  12256   ??  S     9:49PM   0:01.07 /System/Library/Frameworks/ApplicationServices.framework/Frameworks/ATS.framework/Support/fontd
+_mds_stores        575  10.1  0.6 448323632  49088   ??  Ss    9:49PM   2:59.11 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+sonakshigupta     1818   9.4  1.2 442244592  99568   ??  Ss   11:43PM   0:00.90 /System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSavePanelService.xpc/Contents/MacOS/com.apple.appkit.xpc.openAndSavePanelService
+_spotlight        1824   9.1  0.1 441901072  10784   ??  S    11:43PM   0:00.07 /usr/libexec/secd
+
+===== DISK USAGE =====
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1   460Gi    16Gi   351Gi     5%    458k  3.7G    0%   /
+devfs            202Ki   202Ki     0Bi   100%     700     0  100%   /dev
+/dev/disk3s6     460Gi    20Ki   351Gi     1%       0  3.7G    0%   /System/Volumes/VM
+/dev/disk3s2     460Gi    14Gi   351Gi     4%    1.0k  3.7G    0%   /System/Volumes/Preboot
+/dev/disk3s4     460Gi   1.0Gi   351Gi     1%     511  3.7G    0%   /System/Volumes/Update
+/dev/disk1s2     550Mi   6.0Mi   526Mi     2%       1  5.4M    0%   /System/Volumes/xarts
+/dev/disk1s1     550Mi   6.1Mi   526Mi     2%      65  5.4M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3     550Mi   6.6Mi   526Mi     2%     887  5.4M    0%   /System/Volumes/Hardware
+/dev/disk3s5     460Gi    75Gi   351Gi    18%    590k  3.7G    0%   /System/Volumes/Data
+map auto_home      0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+/dev/disk3s1     460Gi    16Gi   351Gi     5%    459k  3.7G    0%   /System/Volumes/Update/mnt1
+
+===== MEMORY INFORMATION (macOS) =====
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                4256.
+Pages active:                            135621.
+Pages inactive:                          129208.
+Pages speculative:                         5768.
+Pages throttled:                              0.
+Pages wired down:                        106434.
+Pages purgeable:                           8150.
+"Translation faults":                  14437387.
+Pages copy-on-write:                     246863.
+Pages zero filled:                     15816652.
+Pages reactivated:                      2378866.
+Pages purged:                            902832.
+File-backed pages:                       123240.
+Anonymous pages:                         147357.
+Pages stored in compressor:              307016.
+Pages occupied by compressor:            113152.
+Decompressions:                         1362590.
+Compressions:                           2306895.
+Pageins:                                1165923.
+Pageouts:                                 34745.
+Swapins:                                      0.
+Swapouts:                                     0.
