@@ -3,21 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Portfolio | Lab 3</title>
-
-  <!-- Poppins font (falls back to sans-serif if offline) -->
+  <meta name="description" content="Sonakshi Gupta — first-semester B.Tech CSE AI & ML student learning software development, web technologies and AI.">
+  <title>Sonakshi Gupta | Student Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body id="top">
-
-  <!-- ============ HEADER / NAVBAR (Flexbox) ============ -->
-  <header class="navbar">
-    <a href="#top" class="logo">My Portfolio</a>
-    <nav>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Sonakshi Gupta home"><span class="brand-mark">SG</span><span>Sonakshi Gupta</span></a>
+    <nav aria-label="Main navigation">
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
@@ -27,99 +24,84 @@
     </nav>
   </header>
 
-  <main>
-    <!-- ============ HERO (Flexbox, animated text) ============ -->
+  <main id="main">
     <section class="hero">
-      <div class="hero-text">
-        <h1>Hi, I am</h1>
-        <h1 class="animated-role">Full Stack Developer</h1>
-        <p>Building modern web applications with MERN stack.</p>
-        <a href="#contact" class="btn hero-btn">Hire Me</a>
+      <div class="hero-copy">
+        <p class="eyebrow">B.TECH CSE · AI &amp; ML · SEMESTER 1</p>
+        <h1>Hi, I'm <span>Sonakshi Gupta.</span></h1>
+        <h2 class="hero-role">Aspiring software developer</h2>
+        <p class="hero-intro">I’m a first-year Computer Science student building my foundations in programming, web development and AI/ML. I enjoy learning by creating projects and exploring how technology solves everyday problems.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work</a>
+          <a class="button button-secondary" href="https://github.com/itzsonakshi86-pixel/Carrer-pathways-capstone/blob/main/Portfolio/resume.pdf?raw=true" target="_blank" rel="noopener">View resume ↗</a>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/itzsonakshi86-pixel" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/sonakshi-gupta-b18650408/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
       </div>
-      <div class="hero-image">
-        <img src="avatar.svg" alt="Profile picture of John Doe">
+      <div class="hero-art" aria-label="Decorative initials SG">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="initials-card"><span>SG</span><small>LEARN · BUILD · GROW</small></div>
+        <span class="spark spark-one">✳</span><span class="spark spark-two">✦</span>
       </div>
     </section>
 
-    <!-- ============ ABOUT ============ -->
-    <section id="about" class="section">
-      <h2>About Me</h2>
-      <p>
-        Hello! My name is John Doe, and I am currently learning web development.
-        This is my first portfolio website where I showcase my passion for creating
-        interactive and responsive web pages. I am a student at KR Mangalam University,
-        pursuing a B.Tech degree, and I am deeply interested in technology and coding.
-        I love exploring new skills every day, and I always aim to improve my knowledge
-        in the field of web development. With a hardworking and consistent mindset,
-        I am determined to grow as a developer and build creative projects that make
-        a real impact.
-      </p>
-      <p>
-        Outside of coding, I enjoy solving problems, reading tech blogs and
-        collaborating with classmates on small team projects.
-      </p>
+    <section class="section about-section" id="about">
+      <div class="section-heading"><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Curious by nature. Learning every day.</h2></div>
+      <p class="section-copy">I’m pursuing B.Tech in Computer Science and Engineering (Artificial Intelligence &amp; Machine Learning) at K.R. Mangalam University. As a first-semester student, I’m developing my technical skills step by step through coursework, practical assignments and collaborative activities. My current focus is strengthening programming fundamentals while exploring software development and AI/ML.</p>
+      <div class="about-facts">
+        <article><span>01</span><h3>My degree</h3><p>B.Tech CSE (AI &amp; ML)</p></article>
+        <article><span>02</span><h3>My university</h3><p>K.R. Mangalam University</p></article>
+        <article><span>03</span><h3>My current stage</h3><p>Semester 1 · Section B</p></article>
+      </div>
     </section>
 
-    <!-- ============ SKILLS (CSS Grid) ============ -->
-    <section id="skills" class="section">
-      <h2>My Skills</h2>
+    <section class="section skills-section" id="skills">
+      <div class="section-heading"><p class="eyebrow">WHAT I'M LEARNING</p><h2>Skills &amp; foundations</h2></div>
       <div class="skills-grid">
-        <div class="skill-card"><h3>HTML</h3><p>Beginner</p></div>
-        <div class="skill-card"><h3>CSS</h3><p>Beginner</p></div>
-        <div class="skill-card"><h3>JavaScript</h3><p>Learning</p></div>
-        <div class="skill-card"><h3>Git &amp; GitHub</h3><p>Beginner</p></div>
-        <div class="skill-card"><h3>React</h3><p>Learning</p></div>
-        <div class="skill-card"><h3>Node.js</h3><p>Learning</p></div>
+        <article class="skill-card"><span>01</span><h3>Python</h3><p>Programming fundamentals</p></article>
+        <article class="skill-card"><span>02</span><h3>HTML &amp; CSS</h3><p>Building responsive web pages</p></article>
+        <article class="skill-card"><span>03</span><h3>Git &amp; GitHub</h3><p>Version control and repositories</p></article>
+        <article class="skill-card"><span>04</span><h3>Linux &amp; Bash</h3><p>Command-line basics and scripting</p></article>
+        <article class="skill-card"><span>05</span><h3>API fundamentals</h3><p>Understanding how applications communicate</p></article>
+        <article class="skill-card"><span>06</span><h3>Computational thinking</h3><p>Decomposition, patterns, abstraction and algorithms</p></article>
       </div>
     </section>
 
-    <!-- ============ PROJECTS (CSS Grid) ============ -->
-    <section id="projects" class="section">
-      <h2>My Projects</h2>
+    <section class="section projects-section" id="projects">
+      <div class="section-heading"><p class="eyebrow">SELECTED WORK</p><h2>Projects &amp; activities</h2></div>
       <div class="projects-grid">
-        <article class="project-card">
-          <h3>Project 1</h3>
-          <p>A simple HTML &amp; CSS webpage.</p>
+        <article class="project-card featured">
+          <p class="project-type">CAREER PATHWAYS · CAPSTONE</p><h3>Career Pathways and Fundamentals</h3>
+          <p>A learning repository documenting practical work and coursework in API fundamentals, Linux commands, Bash shell scripting and a semester-wise learning roadmap.</p>
+          <a href="https://github.com/itzsonakshi86-pixel/Carrer-pathways-capstone" target="_blank" rel="noopener">View GitHub repository ↗</a>
         </article>
         <article class="project-card">
-          <h3>Project 2</h3>
-          <p>Another awesome mini project.</p>
+          <p class="project-type">WEB DEVELOPMENT</p><h3>Personal Portfolio Website</h3>
+          <p>A responsive personal website built with HTML and CSS to introduce my background, developing skills and projects.</p>
+          <a href="https://github.com/itzsonakshi86-pixel/lab-3-cse" target="_blank" rel="noopener">View source code ↗</a>
         </article>
         <article class="project-card">
-          <h3>Project 3</h3>
-          <p>A responsive landing page built with Flexbox and Grid.</p>
-        </article>
-        <article class="project-card">
-          <h3>Project 4</h3>
-          <p>A JavaScript to-do list with add and delete features.</p>
+          <p class="project-type">HACKATHON · PARTICIPATION</p><h3>Aarambhathon 2.0</h3>
+          <p>Participated in a hackathon and gained experience working around ideas, teamwork and problem-solving.</p>
+          <span class="project-note">Participation certificate</span>
         </article>
       </div>
     </section>
 
-    <!-- ============ CONTACT ============ -->
-    <section id="contact" class="section">
-      <h2>Contact Me</h2>
-      <form class="contact-form" action="#" method="post">
-        <label for="name">Name:</label>
-        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+    <section class="section roadmap-section">
+      <div><p class="eyebrow">MY NEXT STEPS</p><h2>Always moving forward.</h2><p>I'm working towards stronger software development skills and building a solid foundation for future AI/ML learning.</p></div>
+      <a class="button button-primary" href="https://github.com/itzsonakshi86-pixel/Carrer-pathways-capstone/blob/main/Portfolio/learning_roadmap.md" target="_blank" rel="noopener">Read my learning roadmap ↗</a>
+    </section>
 
-        <label for="email">Email:</label>
-        <input type="email" id="email" name="email" placeholder="Enter your email" required>
-
-        <label for="message">Message:</label>
-        <textarea id="message" name="message" rows="3" placeholder="Write your message" required></textarea>
-
-        <button type="submit" class="btn">Send</button>
-      </form>
+    <section class="section contact-section" id="contact">
+      <div class="section-heading"><p class="eyebrow">LET'S CONNECT</p><h2>Thanks for visiting.</h2></div>
+      <p>I'm open to connecting with fellow students, learning from others and exploring opportunities to collaborate on beginner-friendly projects.</p>
+      <div class="contact-links"><a href="mailto:">Email</a><a href="https://www.linkedin.com/in/sonakshi-gupta-b18650408/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/itzsonakshi86-pixel" target="_blank" rel="noopener">GitHub ↗</a></div>
     </section>
   </main>
 
-  <!-- ============ FOOTER ============ -->
-  <footer class="footer">
-    <p>&copy; 2025 John Doe. All rights reserved.</p>
-  </footer>
-
-  <a href="#top" class="back-to-top">&#8593; Back to Top</a>
-
+  <footer class="site-footer"><a href="#top">Back to top ↑</a><p>© 2026 Sonakshi Gupta · Built with HTML &amp; CSS</p></footer>
 </body>
 </html>
