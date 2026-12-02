@@ -1,0 +1,30 @@
+======================================
+       SYSTEM INFORMATION REPORT
+======================================
+Name: Sonakshi Gupta
+Roll Number: 2601730234
+Date: Thu Dec  3 01:25:32 IST 2026
+
+----------- CPU INFORMATION ----------
+CPU Model: Apple A18 Pro
+CPU Cores: 6
+
+----------- MEMORY INFORMATION -------
+Physical Memory: 8589934592 bytes
+Memory statistics:
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                4687.
+Pages active:                            122624.
+Pages inactive:                          122036.
+Pages speculative:                           76.
+Pages throttled:                              0.
+
+----------- TOP 3 PROCESSES ----------
+  528 /System/Library/   3.7
+  411 /usr/sbin/coreau   3.7
+ 1800 /System/Library/   2.0
+ 1474 /System/Library/   1.0
+
+======================================
+Report generated successfully.
+======================================

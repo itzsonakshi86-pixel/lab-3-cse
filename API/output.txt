@@ -1,0 +1,12 @@
+================================
+       API INFORMATION
+================================
+
+Student Name: Sonakshi Gupta
+Roll Number: 2601730234
+Project: Developer Portfolio
+Operating System: macOS
+Shell: Bash
+
+API folder successfully created.
+================================
