@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio | Lab 3</title>
+
+  <!-- Poppins font (falls back to sans-serif if offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <!-- ============ HEADER / NAVBAR (Flexbox) ============ -->
+  <header class="navbar">
+    <a href="#top" class="logo">My Portfolio</a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO (Flexbox, animated text) ============ -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Hi, I am</h1>
+        <h1 class="animated-role">Full Stack Developer</h1>
+        <p>Building modern web applications with MERN stack.</p>
+        <a href="#contact" class="btn hero-btn">Hire Me</a>
+      </div>
+      <div class="hero-image">
+        <img src="avatar.svg" alt="Profile picture of John Doe">
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <p>
+        Hello! My name is John Doe, and I am currently learning web development.
+        This is my first portfolio website where I showcase my passion for creating
+        interactive and responsive web pages. I am a student at KR Mangalam University,
+        pursuing a B.Tech degree, and I am deeply interested in technology and coding.
+        I love exploring new skills every day, and I always aim to improve my knowledge
+        in the field of web development. With a hardworking and consistent mindset,
+        I am determined to grow as a developer and build creative projects that make
+        a real impact.
+      </p>
+      <p>
+        Outside of coding, I enjoy solving problems, reading tech blogs and
+        collaborating with classmates on small team projects.
+      </p>
+    </section>
+
+    <!-- ============ SKILLS (CSS Grid) ============ -->
+    <section id="skills" class="section">
+      <h2>My Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card"><h3>HTML</h3><p>Beginner</p></div>
+        <div class="skill-card"><h3>CSS</h3><p>Beginner</p></div>
+        <div class="skill-card"><h3>JavaScript</h3><p>Learning</p></div>
+        <div class="skill-card"><h3>Git &amp; GitHub</h3><p>Beginner</p></div>
+        <div class="skill-card"><h3>React</h3><p>Learning</p></div>
+        <div class="skill-card"><h3>Node.js</h3><p>Learning</p></div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS (CSS Grid) ============ -->
+    <section id="projects" class="section">
+      <h2>My Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3>Project 1</h3>
+          <p>A simple HTML &amp; CSS webpage.</p>
+        </article>
+        <article class="project-card">
+          <h3>Project 2</h3>
+          <p>Another awesome mini project.</p>
+        </article>
+        <article class="project-card">
+          <h3>Project 3</h3>
+          <p>A responsive landing page built with Flexbox and Grid.</p>
+        </article>
+        <article class="project-card">
+          <h3>Project 4</h3>
+          <p>A JavaScript to-do list with add and delete features.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section">
+      <h2>Contact Me</h2>
+      <form class="contact-form" action="#" method="post">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="3" placeholder="Write your message" required></textarea>
+
+        <button type="submit" class="btn">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <p>&copy; 2025 John Doe. All rights reserved.</p>
+  </footer>
+
+  <a href="#top" class="back-to-top">&#8593; Back to Top</a>
+
+</body>
+</html>
